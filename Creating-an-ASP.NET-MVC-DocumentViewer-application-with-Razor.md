@@ -76,7 +76,7 @@ The complete Index.cshtml should now look like this:
     ViewBag.Title = "Index";
 }
 
-<h2>Index</h2>
+&lt;h2&gt;Index&lt;/h2&gt;
 
 @Html.TXTextControl().DocumentViewer(settings =>
 {

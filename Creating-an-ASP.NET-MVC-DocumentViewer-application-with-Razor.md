@@ -56,7 +56,7 @@ Select the file demo.rtf and confirm with Add.
 
 * Open the Index.cshtml view from the Views -> Home folder. Add the following Razor code to the top of the view:
 
-`@using TXTextControl.Web.MVC.DocumentViewer`
+<script src="https://gist.github.com/bjoerntx/94c40afe907b6042d44e0ace258d4277.js"></script>
 
 * Add the following HtmlHelper code to the end of the view page:
 
